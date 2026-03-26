@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kunal Saxena | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body{margin:0;font-family:Poppins;background:#020617;color:#fff;overflow-x:hidden}
+canvas{position:fixed;top:0;left:0;z-index:-1}
+
+/* NAV */
+.nav{
+display:flex;
+justify-content:space-between;
+padding:15px 25px;
+background:#0f172a;
+}
+.logo{color:#00f7ff;font-weight:700;font-size:20px}
+
+/* HERO */
+.hero{padding:80px 20px;max-width:1000px;margin:auto}
+.green{color:#00f7ff}
+.hero h1{font-size:3.5rem;margin:0}
+.highlight{color:#00f7ff}
+.typing{color:#00f7ff;margin-top:10px}
+
+/* BUTTON */
+.btn{
+display:inline-flex;
+align-items:center;
+gap:8px;
+padding:12px 20px;
+border-radius:10px;
+border:none;
+margin-right:10px;
+cursor:pointer;
+background:#0f172a;
+color:#fff;
+transition:0.3s;
+}
+.btn:hover{background:#00f7ff;color:#020617;}
+.btn img{width:18px}
+
+/* CARD */
+.card{
+background:#0f172a;
+margin:30px auto;
+max-width:900px;
+padding:25px;
+border-radius:20px;
+box-shadow:0 0 20px #00f7ff33;
+}
+
+/* GRID */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+.box{background:#020617;padding:20px;border-radius:15px;text-align:center;box-shadow:0 0 10px #00f7ff22;}
+
+/* PROJECT */
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.project-box{
+background:#020617;
+padding:20px;
+border-radius:15px;
+border:1px solid #1e293b;
+text-align:center;
+transition:0.3s;
+box-shadow:0 0 10px #00f7ff22;
+}
+.project-box:hover{
+transform:translateY(-8px);
+box-shadow:0 0 25px #00f7ff;
+}
+
+/* TECH */
+.tech{max-width:900px;margin:auto;padding:20px}
+.tech-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.tech-box{
+background:#0f172a;
+padding:20px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 0 15px #00f7ff22;
+transition:0.3s;
+}
+.tech-box:hover{box-shadow:0 0 25px #00f7ff;transform:translateY(-5px);}
+.tech-box img{width:50px;margin-bottom:10px}
+.skill-bar{background:#1e293b;border-radius:8px;height:10px;margin-top:10px}
+.skill-level{height:10px;border-radius:8px;background:#00f7ff;width:0;}
+
+/* FOOTER */
+footer{
+background:#0a0f1a;
+text-align:center;
+padding:20px;
+color:#aaa;
+font-size:14px;
+margin-top:50px;
+}
+footer a{color:#00f7ff;text-decoration:none;margin:0 10px;transition:0.3s;}
+footer a:hover{text-decoration:underline;color:#fff;}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<div class="nav">
+<div class="logo">KS</div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+<div class="green">● OPEN TO OPPORTUNITIES • 2026</div>
+
+<h1>Kunal <span class="highlight">Saxena</span></h1>
+<div class="typing" id="typing"></div>
+
+<a href="https://github.com/databykunal" target="_blank">
+<button class="btn">
+<img src="https://cdn-icons-png.flaticon.com/512/733/733553.png">GitHub
+</button>
+</a>
+
+<a href="https://www.linkedin.com/in/kunal-saxena-datascience" target="_blank">
+<button class="btn">
+<img src="https://cdn-icons-png.flaticon.com/512/174/174857.png">LinkedIn
+</button>
+</a>
+</div>
+
+<!-- ABOUT -->
+<div class="card">
+<h2>About Me</h2>
+<p>I am a passionate BCA student focused on Data Science and Analytics.</p>
+<p>📧 kunalsaxenad07@gmail.com</p>
+</div>
+
+<!-- QUICK INFO -->
+<div class="card">
+<div class="grid">
+<div class="box">📍 Delhi, India</div>
+<div class="box">🎓 BCA</div>
+<div class="box">📅 1st Year</div>
+<div class="box">💻 Data Science</div>
+</div>
+</div>
+
+<!-- PROJECT -->
+<div class="card">
+<h2>Projects</h2>
+<div class="projects" id="github-projects"></div>
+
+<h3 style="margin-top:20px;">GitHub Activity</h3>
+<div style="text-align:center;margin-top:10px;">
+<a href="https://github.com/databykunal" target="_blank">
+<img src="https://ghchart.rshah.org/databykunal" alt="GitHub Contributions" style="max-width:100%;">
+</a>
+</div>
+</div>
+
+<!-- EXPERIENCE -->
+<div class="card">
+<h2>Experience</h2>
+<div class="grid">
+<div class="box">Self Learning</div>
+<div class="box">Projects Practice</div>
+</div>
+</div>
+
+<!-- CERTIFICATES -->
+<div class="card">
+<h2>Certificates</h2>
+<div class="grid">
+<div class="box">
+<p>View all certificates</p>
+<button onclick="window.open('https://www.linkedin.com/in/kunal-saxena-datascience')">View</button>
+</div>
+<div class="box">More coming soon</div>
+</div>
+</div>
+
+<!-- TECH -->
+<div class="tech">
+<h2>Technical Skills</h2>
+<div class="tech-grid">
+
+<div class="tech-box">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">
+<p>Python</p>
+<div class="skill-bar"><div class="skill-level" style="width:90%"></div></div>
+</div>
+
+<div class="tech-box">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="SQL">
+<p>SQL</p>
+<div class="skill-bar"><div class="skill-level" style="width:80%"></div></div>
+</div>
+
+<div class="tech-box">
+<img src="https://img.icons8.com/color/48/power-bi.png" alt="Power BI">
+<p>Power BI</p>
+<div class="skill-bar"><div class="skill-level" style="width:70%"></div></div>
+</div>
+
+<div class="tech-box">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas">
+<p>Pandas</p>
+<div class="skill-bar"><div class="skill-level" style="width:85%"></div></div>
+</div>
+
+<div class="tech-box">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy">
+<p>NumPy</p>
+<div class="skill-bar"><div class="skill-level" style="width:80%"></div></div>
+</div>
+
+<div class="tech-box">
+<img src="https://cdn-icons-png.flaticon.com/512/732/732220.png" alt="Excel">
+<p>Excel</p>
+<div class="skill-bar"><div class="skill-level" style="width:75%"></div></div>
+</div>
+
+</div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+© 2026 Kunal Saxena | 
+<a href="https://github.com/databykunal" target="_blank">GitHub</a> | 
+<a href="https://www.linkedin.com/in/kunal-saxena-datascience" target="_blank">LinkedIn</a> | 
+<a href="mailto:kunalsaxenad07@gmail.com">Email</a> <br>
+Made with ❤️ using HTML, CSS & JS
+</footer>
+
+<canvas id="bg"></canvas>
+
+<script>
+// typing animation
+const text=["Data Science Enthusiast 🚀","Building Projects 🤖","Future Analyst 📊"];
+let i=0,j=0,str="";
+function type(){
+ if(i<text.length){
+  if(j<text[i].length){
+   str+=text[i][j];
+   document.getElementById("typing").innerText="> "+str;
+   j++;setTimeout(type,50);
+  }else{i++;j=0;str="";setTimeout(type,800);}
+ }
+}
+type();
+
+// GitHub Projects fetch
+async function fetchProjects(){
+ const res=await fetch('https://api.github.com/users/databykunal/repos?sort=updated&per_page=6');
+ const data=await res.json();
+ const container=document.getElementById("github-projects");
+ data.forEach(repo=>{
+  const box=document.createElement("div");
+  box.className="project-box";
+  box.innerHTML=`<h3>${repo.name}</h3><p>${repo.description || 'No description'}</p>
+  <button onclick="window.open('${repo.html_url}')">View</button>`;
+  container.appendChild(box);
+ });
+}
+fetchProjects();
+
+// particles background
+const canvas=document.getElementById("bg");
+const ctx=canvas.getContext("2d");
+canvas.width=window.innerWidth;
+canvas.height=window.innerHeight;
+
+let particles=[];
+for(let i2=0;i2<80;i2++){
+ particles.push({x:Math.random()*canvas.width,y:Math.random()*canvas.height,vx:Math.random(),vy:Math.random()});
+}
+
+function draw(){
+ ctx.clearRect(0,0,canvas.width,canvas.height);
+ particles.forEach(p=>{
+  ctx.fillStyle="#00f7ff";
+  ctx.fillRect(p.x,p.y,2,2);
+  p.x+=p.vx;
+  p.y+=p.vy;
+  if(p.x>canvas.width||p.x<0)p.vx*=-1;
+  if(p.y>canvas.height||p.y<0)p.vy*=-1;
+ });
+ requestAnimationFrame(draw);
+}
+draw();
+</script>
+
+</body>
+</html>
